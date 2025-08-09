@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ramyun ingredient collecting game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="wrap">
+  <header>
+    <h1><span class="badge">🍜</span> ramyun ingredient collecting game</h1>
+    <div id="hud">
+      <div class="pill"><span class="dot good"></span><strong id="goodCount">0</strong>/5 good</div>
+      <div class="pill"><span class="dot bad"></span><strong id="badCount">0</strong>/3 yuck</div>
+      <button class="btn" id="retryTop" title="Restart (R)">↻ Retry</button>
+    </div>
+  </header>
+
+  <main id="gameArea">
+    <canvas id="game"></canvas>
+    <div id="overlay">
+      <div class="card" id="menu">
+        <h2 class="title">Ready to cook? 👩‍🍳👨‍🍳</h2>
+        <p class="subtitle">Move the yellow <b>ramen pot</b> left/right to catch tasty ingredients. Avoid the unfit stuff (like <b>poop</b> 💩 or wooden chips 🪵). Collect <b>5 good</b> before <b>3 bad</b> to win!</p>
+        <div class="cta">
+          <button class="btn" id="startBtn">Start Game ▶</button>
+          <button class="btn" id="howBtn">How to play</button>
+        </div>
+        <div class="legend">
+          <div class="chip">✅ Good: egg 🥚, green onion 🧅, cheese 🧀, mushroom 🍄, fish cake 🍢, spam 🍖</div>
+          <div class="chip">❌ Bad: poop 💩, wood chips 🪵, dirty sock 🧦, battery 🔋</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <span>Controls: ⬅️ ➡️ or A/D • Drag on mobile</span>
+  </footer>
+</div>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
